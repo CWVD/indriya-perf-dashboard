@@ -1,6 +1,6 @@
 {
   "labPulled": "2026-11-30 10:44 UTC",
-  "fieldPulled": "2026-11-23 09:59 UTC",
+  "fieldPulled": "2026-11-30 10:47 UTC",
   "lab": {
     "https://www.indriya.com/": {
       "label": "Homepage",
@@ -386,17 +386,17 @@
         "LCP": {
           "good": 60,
           "ni": 21,
-          "poor": 20
+          "poor": 19
         },
         "CLS": {
-          "good": 83,
-          "ni": 13,
-          "poor": 4
+          "good": 80,
+          "ni": 15,
+          "poor": 5
         },
         "INP": {
-          "good": 60,
+          "good": 61,
           "ni": 29,
-          "poor": 11
+          "poor": 10
         },
         "FCP": {
           "good": 57,
@@ -404,31 +404,31 @@
           "poor": 21
         },
         "TTFB": {
-          "good": 51,
-          "ni": 32,
+          "good": 52,
+          "ni": 31,
           "poor": 17
         }
       },
       "DESKTOP": {
         "LCP": {
           "good": 82,
-          "ni": 9,
+          "ni": 8,
           "poor": 9
         },
         "CLS": {
-          "good": 33,
-          "ni": 42,
-          "poor": 25
+          "good": 37,
+          "ni": 36,
+          "poor": 27
         },
         "INP": {
-          "good": 95,
+          "good": 94,
           "ni": 5,
           "poor": 0
         },
         "FCP": {
-          "good": 85,
-          "ni": 7,
-          "poor": 8
+          "good": 83,
+          "ni": 9,
+          "poor": 9
         }
       }
     },
@@ -437,51 +437,56 @@
       "kind": "Homepage",
       "PHONE": {
         "LCP": {
-          "good": 62,
-          "ni": 21,
-          "poor": 17
+          "good": 60,
+          "ni": 20,
+          "poor": 19
         },
         "CLS": {
-          "good": 86,
-          "ni": 14,
+          "good": 83,
+          "ni": 17,
           "poor": 0
         },
         "INP": {
-          "good": 57,
+          "good": 58,
           "ni": 31,
-          "poor": 12
+          "poor": 11
         },
         "FCP": {
-          "good": 65,
-          "ni": 20,
-          "poor": 15
+          "good": 64,
+          "ni": 19,
+          "poor": 16
         },
         "TTFB": {
-          "good": 59,
-          "ni": 29,
+          "good": 60,
+          "ni": 28,
           "poor": 12
         }
       },
       "DESKTOP": {
         "LCP": {
-          "good": 88,
-          "ni": 7,
-          "poor": 4
-        },
-        "CLS": {
-          "good": 35,
-          "ni": 58,
+          "good": 86,
+          "ni": 6,
           "poor": 8
         },
+        "CLS": {
+          "good": 32,
+          "ni": 59,
+          "poor": 9
+        },
         "INP": {
-          "good": 92,
+          "good": 91,
           "ni": 7,
-          "poor": 1
+          "poor": 2
         },
         "FCP": {
-          "good": 92,
+          "good": 87,
           "ni": 6,
-          "poor": 3
+          "poor": 7
+        },
+        "TTFB": {
+          "good": 80,
+          "ni": 15,
+          "poor": 5
         }
       }
     },
@@ -490,14 +495,14 @@
       "kind": "PLP",
       "PHONE": {
         "LCP": {
-          "good": 54,
+          "good": 55,
           "ni": 23,
-          "poor": 23
+          "poor": 22
         },
         "CLS": {
-          "good": 84,
-          "ni": 15,
-          "poor": 1
+          "good": 82,
+          "ni": 16,
+          "poor": 2
         },
         "INP": {
           "good": 57,
@@ -505,7 +510,7 @@
           "poor": 15
         },
         "FCP": {
-          "good": 46,
+          "good": 45,
           "ni": 28,
           "poor": 26
         },
@@ -521,14 +526,14 @@
       "kind": "PLP",
       "PHONE": {
         "LCP": {
-          "good": 55,
+          "good": 56,
           "ni": 23,
-          "poor": 22
+          "poor": 21
         },
         "CLS": {
-          "good": 84,
-          "ni": 14,
-          "poor": 2
+          "good": 82,
+          "ni": 16,
+          "poor": 3
         },
         "INP": {
           "good": 59,
@@ -536,14 +541,14 @@
           "poor": 14
         },
         "FCP": {
-          "good": 47,
+          "good": 46,
           "ni": 28,
-          "poor": 25
+          "poor": 26
         },
         "TTFB": {
           "good": 43,
-          "ni": 39,
-          "poor": 18
+          "ni": 38,
+          "poor": 19
         }
       }
     }
