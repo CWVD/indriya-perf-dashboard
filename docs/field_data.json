@@ -1,16 +1,6 @@
 {
-  "pulledOn": "2026-12-21 08:06 UTC",
+  "pulledOn": "2026-12-28 09:01 UTC",
   "rows": [
-    {
-      "date": "2026-07-04",
-      "target": "https://www.indriya.com",
-      "label": "Whole site (all pages)",
-      "kind": "Origin",
-      "formFactor": "PHONE",
-      "metric": "LCP",
-      "p75": 4155.0,
-      "rating": "Poor"
-    },
     {
       "date": "2026-07-11",
       "target": "https://www.indriya.com",
@@ -230,16 +220,6 @@
       "metric": "LCP",
       "p75": 3595.0,
       "rating": "Needs Improvement"
-    },
-    {
-      "date": "2026-07-04",
-      "target": "https://www.indriya.com",
-      "label": "Whole site (all pages)",
-      "kind": "Origin",
-      "formFactor": "PHONE",
-      "metric": "CLS",
-      "p75": 0.04,
-      "rating": "Good"
     },
     {
       "date": "2026-07-11",
@@ -462,16 +442,6 @@
       "rating": "Good"
     },
     {
-      "date": "2026-07-04",
-      "target": "https://www.indriya.com",
-      "label": "Whole site (all pages)",
-      "kind": "Origin",
-      "formFactor": "PHONE",
-      "metric": "INP",
-      "p75": 247.0,
-      "rating": "Needs Improvement"
-    },
-    {
       "date": "2026-07-11",
       "target": "https://www.indriya.com",
       "label": "Whole site (all pages)",
@@ -692,16 +662,6 @@
       "rating": "Needs Improvement"
     },
     {
-      "date": "2026-07-04",
-      "target": "https://www.indriya.com",
-      "label": "Whole site (all pages)",
-      "kind": "Origin",
-      "formFactor": "PHONE",
-      "metric": "FCP",
-      "p75": 3433.0,
-      "rating": "Poor"
-    },
-    {
       "date": "2026-07-11",
       "target": "https://www.indriya.com",
       "label": "Whole site (all pages)",
@@ -920,16 +880,6 @@
       "metric": "FCP",
       "p75": 2921.0,
       "rating": "Needs Improvement"
-    },
-    {
-      "date": "2026-07-04",
-      "target": "https://www.indriya.com",
-      "label": "Whole site (all pages)",
-      "kind": "Origin",
-      "formFactor": "PHONE",
-      "metric": "TTFB",
-      "p75": 2362.0,
-      "rating": "Poor"
     },
     {
       "date": "2026-07-11",
@@ -1612,16 +1562,6 @@
       "rating": "Needs Improvement"
     },
     {
-      "date": "2026-07-04",
-      "target": "https://www.indriya.com/",
-      "label": "Homepage",
-      "kind": "Homepage",
-      "formFactor": "PHONE",
-      "metric": "LCP",
-      "p75": 3948.0,
-      "rating": "Needs Improvement"
-    },
-    {
       "date": "2026-07-11",
       "target": "https://www.indriya.com/",
       "label": "Homepage",
@@ -1862,13 +1802,13 @@
       "rating": "Poor"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/",
       "label": "Homepage",
       "kind": "Homepage",
       "formFactor": "PHONE",
-      "metric": "CLS",
-      "p75": 0.88,
+      "metric": "LCP",
+      "p75": 4927.0,
       "rating": "Poor"
     },
     {
@@ -2112,14 +2052,14 @@
       "rating": "Good"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/",
       "label": "Homepage",
       "kind": "Homepage",
       "formFactor": "PHONE",
-      "metric": "INP",
-      "p75": 231.0,
-      "rating": "Needs Improvement"
+      "metric": "CLS",
+      "p75": 0.01,
+      "rating": "Good"
     },
     {
       "date": "2026-07-11",
@@ -2362,13 +2302,13 @@
       "rating": "Needs Improvement"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/",
       "label": "Homepage",
       "kind": "Homepage",
       "formFactor": "PHONE",
-      "metric": "FCP",
-      "p75": 2748.0,
+      "metric": "INP",
+      "p75": 238.0,
       "rating": "Needs Improvement"
     },
     {
@@ -2612,14 +2552,14 @@
       "rating": "Poor"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/",
       "label": "Homepage",
       "kind": "Homepage",
       "formFactor": "PHONE",
-      "metric": "TTFB",
-      "p75": 1504.0,
-      "rating": "Needs Improvement"
+      "metric": "FCP",
+      "p75": 3929.0,
+      "rating": "Poor"
     },
     {
       "date": "2026-07-11",
@@ -2862,14 +2802,14 @@
       "rating": "Poor"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/",
       "label": "Homepage",
       "kind": "Homepage",
-      "formFactor": "DESKTOP",
-      "metric": "LCP",
-      "p75": 1894.0,
-      "rating": "Good"
+      "formFactor": "PHONE",
+      "metric": "TTFB",
+      "p75": 2021.0,
+      "rating": "Poor"
     },
     {
       "date": "2026-07-11",
@@ -3102,13 +3042,13 @@
       "rating": "Needs Improvement"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/",
       "label": "Homepage",
       "kind": "Homepage",
       "formFactor": "DESKTOP",
-      "metric": "CLS",
-      "p75": 0.21,
+      "metric": "LCP",
+      "p75": 3995.0,
       "rating": "Needs Improvement"
     },
     {
@@ -3342,13 +3282,13 @@
       "rating": "Good"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/",
       "label": "Homepage",
       "kind": "Homepage",
       "formFactor": "DESKTOP",
-      "metric": "INP",
-      "p75": 95.0,
+      "metric": "CLS",
+      "p75": 0.1,
       "rating": "Good"
     },
     {
@@ -3582,13 +3522,13 @@
       "rating": "Good"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/",
       "label": "Homepage",
       "kind": "Homepage",
       "formFactor": "DESKTOP",
-      "metric": "FCP",
-      "p75": 1151.0,
+      "metric": "INP",
+      "p75": 95.0,
       "rating": "Good"
     },
     {
@@ -3822,14 +3762,14 @@
       "rating": "Poor"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/",
       "label": "Homepage",
       "kind": "Homepage",
       "formFactor": "DESKTOP",
-      "metric": "TTFB",
-      "p75": 861.0,
-      "rating": "Needs Improvement"
+      "metric": "FCP",
+      "p75": 3717.0,
+      "rating": "Poor"
     },
     {
       "date": "2026-07-11",
@@ -3860,16 +3800,6 @@
       "metric": "TTFB",
       "p75": 729.0,
       "rating": "Good"
-    },
-    {
-      "date": "2026-07-04",
-      "target": "https://www.indriya.com/jewellery/rings",
-      "label": "Rings (PLP)",
-      "kind": "PLP",
-      "formFactor": "PHONE",
-      "metric": "LCP",
-      "p75": 3894.0,
-      "rating": "Needs Improvement"
     },
     {
       "date": "2026-07-11",
@@ -4112,14 +4042,14 @@
       "rating": "Needs Improvement"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/jewellery/rings",
       "label": "Rings (PLP)",
       "kind": "PLP",
       "formFactor": "PHONE",
-      "metric": "CLS",
-      "p75": 0.04,
-      "rating": "Good"
+      "metric": "LCP",
+      "p75": 4030.0,
+      "rating": "Poor"
     },
     {
       "date": "2026-07-11",
@@ -4362,14 +4292,14 @@
       "rating": "Good"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/jewellery/rings",
       "label": "Rings (PLP)",
       "kind": "PLP",
       "formFactor": "PHONE",
-      "metric": "INP",
-      "p75": 269.0,
-      "rating": "Needs Improvement"
+      "metric": "CLS",
+      "p75": 0.04,
+      "rating": "Good"
     },
     {
       "date": "2026-07-11",
@@ -4612,14 +4542,14 @@
       "rating": "Needs Improvement"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/jewellery/rings",
       "label": "Rings (PLP)",
       "kind": "PLP",
       "formFactor": "PHONE",
-      "metric": "FCP",
-      "p75": 3093.0,
-      "rating": "Poor"
+      "metric": "INP",
+      "p75": 274.0,
+      "rating": "Needs Improvement"
     },
     {
       "date": "2026-07-11",
@@ -4862,14 +4792,14 @@
       "rating": "Poor"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/jewellery/rings",
       "label": "Rings (PLP)",
       "kind": "PLP",
       "formFactor": "PHONE",
-      "metric": "TTFB",
-      "p75": 1660.0,
-      "rating": "Needs Improvement"
+      "metric": "FCP",
+      "p75": 3251.0,
+      "rating": "Poor"
     },
     {
       "date": "2026-07-11",
@@ -5112,13 +5042,13 @@
       "rating": "Needs Improvement"
     },
     {
-      "date": "2026-07-04",
-      "target": "https://www.indriya.com/jewellery/neckwear",
-      "label": "Necklaces (PLP)",
+      "date": "2026-12-26",
+      "target": "https://www.indriya.com/jewellery/rings",
+      "label": "Rings (PLP)",
       "kind": "PLP",
       "formFactor": "PHONE",
-      "metric": "LCP",
-      "p75": 3475.0,
+      "metric": "TTFB",
+      "p75": 1459.0,
       "rating": "Needs Improvement"
     },
     {
@@ -5362,14 +5292,14 @@
       "rating": "Needs Improvement"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/jewellery/neckwear",
       "label": "Necklaces (PLP)",
       "kind": "PLP",
       "formFactor": "PHONE",
-      "metric": "CLS",
-      "p75": 0.04,
-      "rating": "Good"
+      "metric": "LCP",
+      "p75": 3851.0,
+      "rating": "Needs Improvement"
     },
     {
       "date": "2026-07-11",
@@ -5612,14 +5542,14 @@
       "rating": "Good"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/jewellery/neckwear",
       "label": "Necklaces (PLP)",
       "kind": "PLP",
       "formFactor": "PHONE",
-      "metric": "INP",
-      "p75": 216.0,
-      "rating": "Needs Improvement"
+      "metric": "CLS",
+      "p75": 0.03,
+      "rating": "Good"
     },
     {
       "date": "2026-07-11",
@@ -5862,13 +5792,13 @@
       "rating": "Needs Improvement"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/jewellery/neckwear",
       "label": "Necklaces (PLP)",
       "kind": "PLP",
       "formFactor": "PHONE",
-      "metric": "FCP",
-      "p75": 2821.0,
+      "metric": "INP",
+      "p75": 249.0,
       "rating": "Needs Improvement"
     },
     {
@@ -6112,14 +6042,14 @@
       "rating": "Poor"
     },
     {
-      "date": "2026-07-04",
+      "date": "2026-12-26",
       "target": "https://www.indriya.com/jewellery/neckwear",
       "label": "Necklaces (PLP)",
       "kind": "PLP",
       "formFactor": "PHONE",
-      "metric": "TTFB",
-      "p75": 1624.0,
-      "rating": "Needs Improvement"
+      "metric": "FCP",
+      "p75": 3141.0,
+      "rating": "Poor"
     },
     {
       "date": "2026-07-11",
@@ -6359,6 +6289,16 @@
       "formFactor": "PHONE",
       "metric": "TTFB",
       "p75": 1479.0,
+      "rating": "Needs Improvement"
+    },
+    {
+      "date": "2026-12-26",
+      "target": "https://www.indriya.com/jewellery/neckwear",
+      "label": "Necklaces (PLP)",
+      "kind": "PLP",
+      "formFactor": "PHONE",
+      "metric": "TTFB",
+      "p75": 1460.0,
       "rating": "Needs Improvement"
     },
     {
