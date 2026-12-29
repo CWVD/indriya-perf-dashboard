@@ -1,5 +1,5 @@
 {
-  "labPulled": "2026-12-28 08:48 UTC",
+  "labPulled": "2026-12-29 08:51 UTC",
   "fieldPulled": "2026-12-28 09:01 UTC",
   "lab": {
     "https://www.indriya.com/": {
@@ -8,30 +8,23 @@
       "mobile": {
         "opps": [
           {
-            "id": "unused-css-rules",
-            "title": "Reduce unused CSS",
-            "detail": "Est savings of 130\u00a0KiB",
-            "savings_ms": 580,
-            "savings_bytes": 133037
-          },
-          {
             "id": "unused-javascript",
             "title": "Reduce unused JavaScript",
             "detail": "Est savings of 473\u00a0KiB",
-            "savings_ms": 0,
-            "savings_bytes": 484232
+            "savings_ms": 600,
+            "savings_bytes": 484523
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "detail": "Est savings of 130\u00a0KiB",
+            "savings_ms": 600,
+            "savings_bytes": 133070
           },
           {
             "id": "total-byte-weight",
             "title": "Avoid enormous network payloads",
             "detail": "Total size was 3,543\u00a0KiB",
-            "savings_ms": null,
-            "savings_bytes": null
-          },
-          {
-            "id": "mainthread-work-breakdown",
-            "title": "Minimize main-thread work",
-            "detail": "2.2\u00a0s",
             "savings_ms": null,
             "savings_bytes": null
           }
@@ -40,23 +33,30 @@
       "desktop": {
         "opps": [
           {
-            "id": "unused-css-rules",
-            "title": "Reduce unused CSS",
-            "detail": "Est savings of 126\u00a0KiB",
-            "savings_ms": 40,
-            "savings_bytes": 128942
-          },
-          {
             "id": "unused-javascript",
             "title": "Reduce unused JavaScript",
             "detail": "Est savings of 472\u00a0KiB",
-            "savings_ms": 0,
-            "savings_bytes": 483530
+            "savings_ms": 120,
+            "savings_bytes": 483670
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "detail": "Est savings of 126\u00a0KiB",
+            "savings_ms": 120,
+            "savings_bytes": 128977
           },
           {
             "id": "total-byte-weight",
             "title": "Avoid enormous network payloads",
             "detail": "Total size was 3,841\u00a0KiB",
+            "savings_ms": null,
+            "savings_bytes": null
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "detail": "2.2\u00a0s",
             "savings_ms": null,
             "savings_bytes": null
           }
@@ -69,10 +69,17 @@
       "mobile": {
         "opps": [
           {
+            "id": "server-response-time",
+            "title": "Reduce initial server response time",
+            "detail": "Root document took 1,360\u00a0ms",
+            "savings_ms": 1261,
+            "savings_bytes": null
+          },
+          {
             "id": "unused-css-rules",
             "title": "Reduce unused CSS",
             "detail": "Est savings of 135\u00a0KiB",
-            "savings_ms": 580,
+            "savings_ms": 590,
             "savings_bytes": 137840
           },
           {
@@ -80,19 +87,19 @@
             "title": "Reduce unused JavaScript",
             "detail": "Est savings of 474\u00a0KiB",
             "savings_ms": 0,
-            "savings_bytes": 485039
+            "savings_bytes": 484935
           },
           {
             "id": "total-byte-weight",
             "title": "Avoid enormous network payloads",
-            "detail": "Total size was 3,311\u00a0KiB",
+            "detail": "Total size was 3,310\u00a0KiB",
             "savings_ms": null,
             "savings_bytes": null
           },
           {
             "id": "mainthread-work-breakdown",
             "title": "Minimize main-thread work",
-            "detail": "2.6\u00a0s",
+            "detail": "2.2\u00a0s",
             "savings_ms": null,
             "savings_bytes": null
           }
@@ -105,26 +112,19 @@
             "title": "Reduce unused CSS",
             "detail": "Est savings of 128\u00a0KiB",
             "savings_ms": 70,
-            "savings_bytes": 131556
+            "savings_bytes": 131555
           },
           {
             "id": "unused-javascript",
             "title": "Reduce unused JavaScript",
-            "detail": "Est savings of 474\u00a0KiB",
+            "detail": "Est savings of 473\u00a0KiB",
             "savings_ms": 0,
-            "savings_bytes": 485131
+            "savings_bytes": 484456
           },
           {
             "id": "total-byte-weight",
             "title": "Avoid enormous network payloads",
-            "detail": "Total size was 3,241\u00a0KiB",
-            "savings_ms": null,
-            "savings_bytes": null
-          },
-          {
-            "id": "mainthread-work-breakdown",
-            "title": "Minimize main-thread work",
-            "detail": "2.2\u00a0s",
+            "detail": "Total size was 3,242\u00a0KiB",
             "savings_ms": null,
             "savings_bytes": null
           }
@@ -137,55 +137,30 @@
       "mobile": {
         "opps": [
           {
+            "id": "server-response-time",
+            "title": "Reduce initial server response time",
+            "detail": "Root document took 1,260\u00a0ms",
+            "savings_ms": 1157,
+            "savings_bytes": null
+          },
+          {
             "id": "unused-css-rules",
             "title": "Reduce unused CSS",
             "detail": "Est savings of 135\u00a0KiB",
-            "savings_ms": 730,
-            "savings_bytes": 138145
+            "savings_ms": 710,
+            "savings_bytes": 138144
           },
           {
             "id": "unused-javascript",
             "title": "Reduce unused JavaScript",
-            "detail": "Est savings of 474\u00a0KiB",
+            "detail": "Est savings of 468\u00a0KiB",
             "savings_ms": 0,
-            "savings_bytes": 485033
+            "savings_bytes": 479493
           },
           {
             "id": "total-byte-weight",
             "title": "Avoid enormous network payloads",
-            "detail": "Total size was 4,088\u00a0KiB",
-            "savings_ms": null,
-            "savings_bytes": null
-          },
-          {
-            "id": "mainthread-work-breakdown",
-            "title": "Minimize main-thread work",
-            "detail": "2.4\u00a0s",
-            "savings_ms": null,
-            "savings_bytes": null
-          }
-        ]
-      },
-      "desktop": {
-        "opps": [
-          {
-            "id": "unused-css-rules",
-            "title": "Reduce unused CSS",
-            "detail": "Est savings of 129\u00a0KiB",
-            "savings_ms": 60,
-            "savings_bytes": 132089
-          },
-          {
-            "id": "unused-javascript",
-            "title": "Reduce unused JavaScript",
-            "detail": "Est savings of 476\u00a0KiB",
-            "savings_ms": 0,
-            "savings_bytes": 487071
-          },
-          {
-            "id": "total-byte-weight",
-            "title": "Avoid enormous network payloads",
-            "detail": "Total size was 4,008\u00a0KiB",
+            "detail": "Total size was 4,089\u00a0KiB",
             "savings_ms": null,
             "savings_bytes": null
           },
@@ -199,7 +174,39 @@
           {
             "id": "mainthread-work-breakdown",
             "title": "Minimize main-thread work",
-            "detail": "5.2\u00a0s",
+            "detail": "5.3\u00a0s",
+            "savings_ms": null,
+            "savings_bytes": null
+          }
+        ]
+      },
+      "desktop": {
+        "opps": [
+          {
+            "id": "server-response-time",
+            "title": "Reduce initial server response time",
+            "detail": "Root document took 1,290\u00a0ms",
+            "savings_ms": 1193,
+            "savings_bytes": null
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "detail": "Est savings of 129\u00a0KiB",
+            "savings_ms": 70,
+            "savings_bytes": 132088
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "detail": "Est savings of 475\u00a0KiB",
+            "savings_ms": 0,
+            "savings_bytes": 486447
+          },
+          {
+            "id": "total-byte-weight",
+            "title": "Avoid enormous network payloads",
+            "detail": "Total size was 4,008\u00a0KiB",
             "savings_ms": null,
             "savings_bytes": null
           }
@@ -214,42 +221,42 @@
           {
             "id": "server-response-time",
             "title": "Reduce initial server response time",
-            "detail": "Root document took 4,930\u00a0ms",
-            "savings_ms": 4826,
+            "detail": "Root document took 3,740\u00a0ms",
+            "savings_ms": 3639,
             "savings_bytes": null
           },
           {
             "id": "unused-css-rules",
             "title": "Reduce unused CSS",
             "detail": "Est savings of 135\u00a0KiB",
-            "savings_ms": 720,
-            "savings_bytes": 137761
+            "savings_ms": 700,
+            "savings_bytes": 137760
           },
           {
             "id": "unused-javascript",
             "title": "Reduce unused JavaScript",
-            "detail": "Est savings of 668\u00a0KiB",
+            "detail": "Est savings of 669\u00a0KiB",
             "savings_ms": 0,
-            "savings_bytes": 683830
+            "savings_bytes": 684702
           },
           {
             "id": "total-byte-weight",
             "title": "Avoid enormous network payloads",
-            "detail": "Total size was 4,489\u00a0KiB",
+            "detail": "Total size was 4,483\u00a0KiB",
             "savings_ms": null,
             "savings_bytes": null
           },
           {
             "id": "bootup-time",
             "title": "Reduce JavaScript execution time",
-            "detail": "1.8\u00a0s",
+            "detail": "1.6\u00a0s",
             "savings_ms": null,
             "savings_bytes": null
           },
           {
             "id": "mainthread-work-breakdown",
             "title": "Minimize main-thread work",
-            "detail": "3.3\u00a0s",
+            "detail": "3.2\u00a0s",
             "savings_ms": null,
             "savings_bytes": null
           }
@@ -258,37 +265,44 @@
       "desktop": {
         "opps": [
           {
+            "id": "server-response-time",
+            "title": "Reduce initial server response time",
+            "detail": "Root document took 3,540\u00a0ms",
+            "savings_ms": 3438,
+            "savings_bytes": null
+          },
+          {
             "id": "unused-css-rules",
             "title": "Reduce unused CSS",
             "detail": "Est savings of 129\u00a0KiB",
-            "savings_ms": 80,
-            "savings_bytes": 132443
+            "savings_ms": 90,
+            "savings_bytes": 132442
           },
           {
             "id": "unused-javascript",
             "title": "Reduce unused JavaScript",
             "detail": "Est savings of 672\u00a0KiB",
             "savings_ms": 0,
-            "savings_bytes": 687781
+            "savings_bytes": 687773
           },
           {
             "id": "total-byte-weight",
             "title": "Avoid enormous network payloads",
-            "detail": "Total size was 4,410\u00a0KiB",
+            "detail": "Total size was 4,405\u00a0KiB",
             "savings_ms": null,
             "savings_bytes": null
           },
           {
             "id": "bootup-time",
             "title": "Reduce JavaScript execution time",
-            "detail": "2.4\u00a0s",
+            "detail": "3.1\u00a0s",
             "savings_ms": null,
             "savings_bytes": null
           },
           {
             "id": "mainthread-work-breakdown",
             "title": "Minimize main-thread work",
-            "detail": "4.7\u00a0s",
+            "detail": "5.4\u00a0s",
             "savings_ms": null,
             "savings_bytes": null
           }
@@ -303,42 +317,42 @@
           {
             "id": "server-response-time",
             "title": "Reduce initial server response time",
-            "detail": "Root document took 6,250\u00a0ms",
-            "savings_ms": 6148,
+            "detail": "Root document took 4,330\u00a0ms",
+            "savings_ms": 4228,
             "savings_bytes": null
           },
           {
             "id": "unused-css-rules",
             "title": "Reduce unused CSS",
             "detail": "Est savings of 135\u00a0KiB",
-            "savings_ms": 730,
+            "savings_ms": 720,
             "savings_bytes": 137760
           },
           {
             "id": "unused-javascript",
             "title": "Reduce unused JavaScript",
-            "detail": "Est savings of 665\u00a0KiB",
+            "detail": "Est savings of 668\u00a0KiB",
             "savings_ms": 0,
-            "savings_bytes": 681460
+            "savings_bytes": 684197
           },
           {
             "id": "total-byte-weight",
             "title": "Avoid enormous network payloads",
-            "detail": "Total size was 4,076\u00a0KiB",
+            "detail": "Total size was 4,077\u00a0KiB",
             "savings_ms": null,
             "savings_bytes": null
           },
           {
             "id": "bootup-time",
             "title": "Reduce JavaScript execution time",
-            "detail": "1.7\u00a0s",
+            "detail": "2.6\u00a0s",
             "savings_ms": null,
             "savings_bytes": null
           },
           {
             "id": "mainthread-work-breakdown",
             "title": "Minimize main-thread work",
-            "detail": "3.0\u00a0s",
+            "detail": "5.3\u00a0s",
             "savings_ms": null,
             "savings_bytes": null
           }
@@ -350,34 +364,34 @@
             "id": "unused-css-rules",
             "title": "Reduce unused CSS",
             "detail": "Est savings of 129\u00a0KiB",
-            "savings_ms": 100,
+            "savings_ms": 80,
             "savings_bytes": 132442
           },
           {
             "id": "unused-javascript",
             "title": "Reduce unused JavaScript",
-            "detail": "Est savings of 672\u00a0KiB",
+            "detail": "Est savings of 671\u00a0KiB",
             "savings_ms": 0,
-            "savings_bytes": 687963
+            "savings_bytes": 687170
           },
           {
             "id": "total-byte-weight",
             "title": "Avoid enormous network payloads",
-            "detail": "Total size was 4,001\u00a0KiB",
+            "detail": "Total size was 4,000\u00a0KiB",
             "savings_ms": null,
             "savings_bytes": null
           },
           {
             "id": "bootup-time",
             "title": "Reduce JavaScript execution time",
-            "detail": "1.4\u00a0s",
+            "detail": "2.4\u00a0s",
             "savings_ms": null,
             "savings_bytes": null
           },
           {
             "id": "mainthread-work-breakdown",
             "title": "Minimize main-thread work",
-            "detail": "2.7\u00a0s",
+            "detail": "4.3\u00a0s",
             "savings_ms": null,
             "savings_bytes": null
           }
@@ -390,25 +404,18 @@
       "mobile": {
         "opps": [
           {
-            "id": "server-response-time",
-            "title": "Reduce initial server response time",
-            "detail": "Root document took 1,330\u00a0ms",
-            "savings_ms": 1229,
-            "savings_bytes": null
-          },
-          {
             "id": "unused-css-rules",
             "title": "Reduce unused CSS",
             "detail": "Est savings of 133\u00a0KiB",
-            "savings_ms": 590,
-            "savings_bytes": 136606
+            "savings_ms": 580,
+            "savings_bytes": 136631
           },
           {
             "id": "unused-javascript",
             "title": "Reduce unused JavaScript",
             "detail": "Est savings of 471\u00a0KiB",
             "savings_ms": 0,
-            "savings_bytes": 482306
+            "savings_bytes": 482111
           },
           {
             "id": "total-byte-weight",
@@ -420,14 +427,14 @@
           {
             "id": "bootup-time",
             "title": "Reduce JavaScript execution time",
-            "detail": "2.1\u00a0s",
+            "detail": "2.7\u00a0s",
             "savings_ms": null,
             "savings_bytes": null
           },
           {
             "id": "mainthread-work-breakdown",
             "title": "Minimize main-thread work",
-            "detail": "4.3\u00a0s",
+            "detail": "5.9\u00a0s",
             "savings_ms": null,
             "savings_bytes": null
           }
@@ -440,33 +447,19 @@
             "title": "Reduce unused CSS",
             "detail": "Est savings of 128\u00a0KiB",
             "savings_ms": 70,
-            "savings_bytes": 131538
+            "savings_bytes": 131563
           },
           {
             "id": "unused-javascript",
             "title": "Reduce unused JavaScript",
-            "detail": "Est savings of 471\u00a0KiB",
+            "detail": "Est savings of 465\u00a0KiB",
             "savings_ms": 0,
-            "savings_bytes": 481905
+            "savings_bytes": 476512
           },
           {
             "id": "total-byte-weight",
             "title": "Avoid enormous network payloads",
-            "detail": "Total size was 6,192\u00a0KiB",
-            "savings_ms": null,
-            "savings_bytes": null
-          },
-          {
-            "id": "bootup-time",
-            "title": "Reduce JavaScript execution time",
-            "detail": "2.0\u00a0s",
-            "savings_ms": null,
-            "savings_bytes": null
-          },
-          {
-            "id": "mainthread-work-breakdown",
-            "title": "Minimize main-thread work",
-            "detail": "4.4\u00a0s",
+            "detail": "Total size was 6,144\u00a0KiB",
             "savings_ms": null,
             "savings_bytes": null
           }
